@@ -1,4 +1,4 @@
-# 大冰的小屋 · 热点监控工作台
+# 大冰的小屋热点监控工作台小九
 
 #大冰的小屋　#音乐热点　#短视频选题
 
@@ -27,7 +27,7 @@
 需要支持本地文件和命令执行的桌面版 WorkBuddy。生成日报需要 Python 3.9 或更新版本，脚本只用标准库。
 
 1. 下载上面的 ZIP，在 WorkBuddy 的技能管理页导入并启用。
-2. 输入“打开大冰的小屋热点监控工作台，查看示例日报”。
+2. 输入“打开大冰的小屋热点监控工作台小九，查看示例日报”。
 3. 输入“更新今天的音乐热点，找出适合吉他弹唱的歌，并列出榜位和原帖”。继续使用同一工作区即可积累历史日期。
 
 新日报留在本地。若要更新在线版，检查新生成的 HTML 后将其作为 index.html 发布。收集失败时保留上次有效数据和核验时间。平台可能限制访问或隐藏部分互动指标。
@@ -42,4 +42,4 @@ python3 scripts/workbench.py publish --workspace ./demo --input assets/example.j
 
 打开 demo 目录中的“热点监控工作台.html”。更新流程见包内 SKILL.md，字段见 references/workbench.md，选曲规则见 references/music.md。
 
-版本 1.0.0 · 维护者 ngockien150-ai · [问题反馈](https://github.com/ngockien150-ai/dabing-music-hotspot-workbench/issues)
+版本 1.1.0 · 维护者 ngockien150-ai · [问题反馈](https://github.com/ngockien150-ai/dabing-music-hotspot-workbench/issues)
